@@ -145,6 +145,7 @@
     }
 
     .steps { counter-reset: step; list-style: none; padding: 0; }
+    .steps li > span { flex: 1; min-width: 0; display: block; }
     .steps li {
       counter-increment: step;
       display: flex;
@@ -233,10 +234,10 @@
     <section class="card request-card" aria-labelledby="in-app-title">
       <h2 id="in-app-title">Delete from the LyfQR app</h2>
       <ol class="steps">
-        <li>Open LyfQR and go to <strong>My Profile</strong>.</li>
-        <li>Scroll to <strong>Account Control</strong> and select <strong>Delete My Account Permanently</strong>.</li>
-        <li>Choose a reason and select <strong>Verify via Gmail OTP</strong>.</li>
-        <li>Enter the one-time code sent to your registered email to confirm the request.</li>
+        <li><span>Open LyfQR and go to <strong>My Profile</strong>.</span></li>
+        <li><span>Scroll to <strong>Account Control</strong> and select <strong>Delete My Account Permanently</strong>.</span></li>
+        <li><span>Choose a reason and select <strong>Verify via Gmail OTP</strong>.</span></li>
+        <li><span>Enter the one-time code sent to your registered email to confirm the request.</span></li>
       </ol>
       <div class="notice"><strong>Security:</strong> Check your inbox and Spam/Junk folder for the LyfQR verification email from <strong>no-reply@lyfqr.com</strong>. Enter the one-time code only in the LyfQR app. LyfQR Support will never ask you to email or share your Unique Code, or OTP.</div>
     </section>
